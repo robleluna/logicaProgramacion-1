@@ -28,3 +28,15 @@
 Al final de tu práctica, tienes que subir el ejercicio a tu repositorio de GitHub.
 
 Colócalo en un repositorio llamado “logica-programacion-1”
+
+==== Pseudocódigo del algoritmo ====
+1. Solicita 3 números en el prompt.
+
+2. Casos de condición: 
+    >Si la variable "a" es el mayor - se comparan las variables "b" y "c" para determinar el mayor entre ellos.
+    >Si la variable "b" es el mayor - se comparan las variables "a" y "c" para determinar el mayor entre ellos.
+
+3. Mostrar los valores de las varibles de:
+    >Mayor a menor y de Menor a mayor
+
+4. Si las variables son iguales, se muestra un mensaje comunicando está situación
